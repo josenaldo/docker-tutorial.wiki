@@ -2,4 +2,4 @@
 
 - [docker](docker)
 - [docker stack](docker-stack)
-- [docker-machine](docker-machine.md)
+- [docker-machine](docker-machine)
